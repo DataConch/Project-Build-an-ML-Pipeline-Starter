@@ -179,3 +179,11 @@ Please, make sure all steps are using **the same** python version and that you h
 ## License
 
 [License](LICENSE.txt)
+
+
+
+## Links
+
+Github: https://github.com/DataConch/Project-Build-an-ML-Pipeline-Starter
+
+WanDB: https://forge.coreweave.com/wandb/richm125-western-governors-university/nyc_airbnb
